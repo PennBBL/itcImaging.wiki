@@ -33,9 +33,9 @@ Movement: 4
 
 Did not have enough eligible runs: 15
 
-Did not complete study: 4
+Did not complete study: 5
 
-Total excluded: 31
+Total excluded: 36
 
 Total included: 147 (BPD=41; MDD=15; NC=50; PSY=41)
 
