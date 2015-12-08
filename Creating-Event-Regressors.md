@@ -1,23 +1,24 @@
 [Would describe briefly how you did this-- code should be in repo and paths to code used on filesystem]
 
-All analysis files are in the folder /import/monstrum/fndm2_new/progs/ under appropriate subfolders.
+This is done through a matlab script, /import/monstrum/fndm2_new/progs/ITC
+matlabvaneregressor.m, which reads the /import/monstrum/fndm2_new/progs/behavioral/
+eligible_fndm2.mat list and only creates regressors for eligible runs. This calls on the file /import/monstrum/fndm2_new/progs/ITC/fndm2_createregressor.m to generate each set of regressors.
 
-**behavioral**
+Currently, it creates 7 regressors for each run for each subject. Each deletes the first 6 volumes/2 trials/18 seconds. Additionally, if a subject missed a trial it was deleted from all regressors except the 'missed' regressor:
 
-(/import/monstrum/fndm2_new/progs/behavioral/)
-I moved all the itc text files into the [subject ID]/behavioral folder (in NODRA there is an 'itc' subfolder). I ran /import/monstrum/fndm2_new/progs/behavioral/combine_ITC_runs_fndm.sh, which concatenates all the text files into one combined file.
+SUBID_itc_RUN_reg_event.txt - list of when each trial began
 
-/import/monstrum/fndm2_new/progs/behavioral/neuroITC.m reads through all subject folders to extract the data from the combined files. This generates two files, analyzeddata.mat and neuroecentiredata.mat. analyzeddata.mat is a bit cleaner than the neuroecentiredata.mat. This script relies on ITCanalysis.m to actually run the logistic function.
+SUBID_itc_RUN_reg_amt.txt - varies by the amount of the later option
 
-Next I ran /import/monstrum/fndm2_new/progs/behavioral/deletedtrials.m to also calculate how many trials were missed and therefore removed. Finally, /import/monstrum/fndm2_new/progs/behavioral/eligibility_fndm2.m goes through the data and determines who is eligible and produces both eligible_fndm2.mat and eligible_fndm2.csv files, which lists the scanID, bblID, k-value, eligible runs, and total eligible runs for every eligible subject. This script relies on analyzeddata.mat, combined_epiQA10.xls (for the movement data), and Wolf_Satt_all_study_diagnosis_2015-11-17.xls (for group assignment).
+SUBID_itc_RUN_reg_del.txt - varies by the delay of the later option
 
-***
-**Coregistration**
+SUBID_itc_RUN_reg_sv.txt - varies by the subjective value of the later option (subject-specific and based on k)
 
-***
-**ITC**
+SUBID_itc_RUN_reg_choice.txt - 1 if they chose the later option, 0 if they chose the now option
 
+SUBID_itc_RUN_reg_chosenval.txt - varies by the subjective value of which ever option they selected (subject-specific and based on k)
 
+SUBID_itc_RUN_reg_defsvdiff.txt- varies by the difference of subjective values between options (subject-specific and based on k)
 
-
+SUBID_itc_RUN_reg_missed.txt - 1 if they missed the trial
 
