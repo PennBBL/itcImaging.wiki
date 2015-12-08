@@ -1,5 +1,8 @@
 Welcome to the itcImaging wiki!
+**Subjects**
 
+***
+**Data**
 
 Data comes from two different studies, FNDM2 (derived from DAY2) and NODRA. Subjects in NODRA only had two itc runs, while FNDM2 had 4 runs. 
 
@@ -13,7 +16,7 @@ r = the right side of the screen in scanner (the red button).
 
 **In analyses, the first two trials for each run are ignored. This means that the first 18 seconds (or six slices) are removed.**
 
-***
+
 **k values tested**
 
 run 1: min=0.000155; max=0.153571
