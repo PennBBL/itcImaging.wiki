@@ -1,6 +1,6 @@
 Welcome to the itcImaging wiki!
 
-[can have overview w/ trial timing pasted from your googledoc]
+
 Data comes from two different studies, FNDM2 (derived from DAY2) and NODRA. Subjects in NODRA only had two itc runs, while FNDM2 had 4 runs. 
 
 In the eprime tasks, each trial was 4 seconds long, with jittered ITI. All subjects saw the same order with identical timing. 
