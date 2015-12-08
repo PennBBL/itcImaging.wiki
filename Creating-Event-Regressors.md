@@ -3,6 +3,7 @@
 All analysis files are in the folder /import/monstrum/fndm2_new/progs/ under appropriate subfolders.
 
 **behavioral**
+
 (/import/monstrum/fndm2_new/progs/behavioral/)
 I moved all the itc text files into the [subject ID]/behavioral folder (in NODRA there is an 'itc' subfolder). I ran /import/monstrum/fndm2_new/progs/behavioral/combine_ITC_runs_fndm.sh, which concatenates all the text files into one combined file.
 
