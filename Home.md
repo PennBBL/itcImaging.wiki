@@ -32,16 +32,3 @@ run 3: min=0.000735; max=0.182143
 
 run 4: min=0.001708; max=0.65
 
-***
-
-**Behavioral Exclusion Criteria:**
-
-R2<0.30
-
-Participants chose >99% now/later, unless RT & difficulty correlation is greater than -.165 (one-tailed p value >.05) based on 100 trials 
-
-for each run mean relative motion is <.30
-
-for each run the participant answered 90% of trials (45 trials)
-
-participants must have at least 2 eligible runs
