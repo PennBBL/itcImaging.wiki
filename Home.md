@@ -53,6 +53,7 @@ run 4: min=0.001708; max=0.65
 ***
 
 **Behavioral Exclusion Criteria:**
+
 R2<0.30
 
 Participants chose >99% now/later, unless RT & difficulty correlation is greater than -.165 (one-tailed p value >.05) based on 100 trials 
