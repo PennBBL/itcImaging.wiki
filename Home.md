@@ -9,6 +9,8 @@ Data comes from two different studies, FNDM2 (derived from DAY2) and NODRA. 102 
 ***
 **Data**
 
+located in /import/monstrum/fndm2_new/subjects
+
 Subjects in NODRA only had two itc runs, while FNDM2 had 4 runs. To be included, they must have at least 2 eligible runs.
 
 In the eprime tasks, each trial was 4 seconds long, with jittered ITI. All subjects saw the same order with identical timing. 
