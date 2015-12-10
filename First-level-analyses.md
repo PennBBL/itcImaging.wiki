@@ -4,6 +4,8 @@ SV GLM:
 
 This model looks at the subjective value of each trial. This is a full analysis (prestats and stats), with the event regressor, sv regressor, and missed trial regressor. 
 
+preprocessing and co-registration must be run beforehand. 
+
 scripts should all be labeled with *_sv_20151120
 
 template for the first level feat: /import/monstrum/fndm2_new/progs/ITC/fsf_templates/level1_stats_fndm2_sv_template_20151120.fsf
