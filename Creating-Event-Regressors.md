@@ -4,7 +4,7 @@ This is done through a matlab script, /import/monstrum/fndm2_new/progs/ITC
 matlabvaneregressor.m, which reads the /import/monstrum/fndm2_new/progs/behavioral/
 eligible_fndm2.mat list and only creates regressors for eligible runs. This calls on the file /import/monstrum/fndm2_new/progs/ITC/fndm2_createregressor.m to generate each set of regressors.
 
-Currently, it creates 7 regressors for each run for each subject. Each deletes the first 6 volumes/2 trials/18 seconds. Additionally, if a subject missed a trial it was deleted from all regressors except the 'missed' regressor:
+Currently, it creates 7 regressors for each run for each subject (in their behavioral folder - /import/monstrum/fndm2_new/subjects/[bblid_scanid]/behavioral). Each deletes the first 6 volumes/2 trials/18 seconds. Additionally, if a subject missed a trial it was deleted from all regressors except the 'missed' regressor:
 
 SUBID_itc_RUN_reg_event.txt - list of when each trial began
 
