@@ -19,7 +19,7 @@ participants must have at least 2 eligible runs
 
 **Excluded prior to behavioral processing:**
 
-15428_5734 (squeezed the call bell every run but #2); 17797_8708 (didn't finish scan); 18161_8817 (didn't finish scan); 18271_9168 (didn't finish scan);
+15428_5734 (squeezed the call bell every run but #2); 17797_8708 (didn't finish scan); 18161_8817 (didn't finish scan); 18271_9168 (didn't finish scan); 16661_6716 (pilot subject);
 
 **Excluded participant statistics:**
 
@@ -40,7 +40,6 @@ Total excluded: 36
 Total included: 147 (BPD=41; MDD=15; NC=50; PSY=41)
 
 ***
-All analysis files are in the folder /import/monstrum/fndm2_new/progs/ under appropriate subfolders.
 
 **behavioral**
 
