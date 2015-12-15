@@ -19,7 +19,7 @@ participants must have at least 2 eligible runs
 
 **Excluded prior to behavioral processing:**
 
-17096_6849 (fell asleep in scanner); 15428_5734 (squeezed the call bell every run but #2); 17797_8708 (didn't finish scan); 18161_8817 (didn't finish scan); (missing someone)
+15428_5734 (squeezed the call bell every run but #2); 17797_8708 (didn't finish scan); 18161_8817 (didn't finish scan); 18271_9168 (didn't finish scan);
 
 **Excluded participant statistics:**
 
