@@ -4,7 +4,7 @@ SV GLM:
 
 This model looks at the subjective value of each trial. This is a full analysis (prestats and stats), with the event regressor, sv regressor, and missed trial regressor. 
 
-preprocessing and co-registration must be run beforehand. 
+preprocessing must be completed beforehand, and the regressors need to be made. 
 
 scripts should all be labeled with *_sv_20151120
 
