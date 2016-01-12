@@ -17,7 +17,9 @@ results are in /import/monstrum/fndm2_new/subjects/group_sv_20151120/cope*/Group
 
 Group Contrasts:
 
-I also ran the same test, except comparing the groups using FSL's cell mean.
+I also ran the same test, except comparing the groups using FSL's cell mean 4-factor anova. Will redo in ANTs-R.
 
-groupContrasts is the design file
+groupContrasts is the design file. All other files are the same as above (with the featname changed)
+
+results are in /import/monstrum/fndm2_new/subjects/group_sv_20151120/cope*/GroupContrasts
 
