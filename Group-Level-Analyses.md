@@ -16,6 +16,8 @@ this script loops through the three main variables (SV, magnitude, and delay) an
 
 output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n146_cope.[model]_eligible/[variable]_age_sex_motion
 
+thresholdingDimension.sh applies easy_thresh as a loop
+
 **Dimensional with Group**
 
 This includes the same variables for the dimensional model, but now includes covariates for each group.
@@ -29,6 +31,7 @@ this script loops through the three main variables (SV, magnitude, and delay) an
 
 output is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n146_cope.[model]_ eligible/group_ [variable]_age_sex_motion"
 
+thresholdingGroup.sh applies easy_thresh as a loop
 
 **Group**
 
