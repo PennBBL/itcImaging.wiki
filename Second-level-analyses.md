@@ -18,9 +18,8 @@ coregistration can be found here:
 with this loop (can be edited to loop through any of the lists):
 /import/monstrum/fndm2_new/progs/coregistration/bbr_coreg_loop_fndm2_20140917.sh
 
-**Mag + Delay GLM **
 
-**SV GLM**
+**Mag + Delay GLM**
 
 single subject script is here:
 /import/monstrum/fndm2_new/progs/ITC/dramms_reg_apply_and_level2_fe_magdel_20160125.sh
