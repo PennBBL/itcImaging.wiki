@@ -1,25 +1,37 @@
-**SV GLM analyses:**
+scripts are located in /import/monstrum/fndm2_new/progs/groupLevelAnalysis
 
-files are located /import/monstrum/fndm2_new/progs/groupLevelAnalysis
+output is located in /import/monstrum/fndm2_new/groupAnalyses
 
-Group Mean:
+all analyses include age+sex+motion as covariates.
+
+**Dimensional**
+
+Dimensional analyses refer to any of the continuous variables we are interested in. These include MAP (anhedonia - higher is more anhedonia); BDI (depression - higher is more depressed); BAI (anxiety - higher is more anxiety?); BSS (sensation-seeking - higher is more sensation-seeking?); log K (discounting - higher is more impatient). This script also replaces any missing variable data with the vector mean.
+
+each model is organized as (intercept) + variable + age + sex + motion
+
+this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLevelAnalysis/Group_analyses_dimension.R
+
+this script loops through the three main variables (SV, magnitude, and delay) and each of the dimensional variables. 
+
+output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n146_cope.[model]_eligible/[variable]_age_sex_motion
+
+**Dimensional with Group**
+
+This includes the same variables for the dimensional model, but now includes covariates for each group.
+
+each model is organized as (intercept) + BPD + MDD + CR + PSY + variable + age + sex + motion
+ (normal control is left out to avoid rank-deficiency) 
+
+this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLevelAnalysis/Group_analyses.R
+
+this script loops through the three main variables (SV, magnitude, and delay) and each of the dimensional variables. 
+
+output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n146_cope.[model]_eligible/group_[variable]_age_sex_motion
 
 
-groupMean is the design file - it’s just 147 rows for each input. no other contrasts included.
+**Group**
 
-groupAssignments.csv is the list of subjects that is read to merge the files
+I also ran the above group model without the dimensional variable, but will additionally look at this using ANTsR to run an anova instead.
 
-sv_20151120/mergeFiles.sh is the script to run fslmerge and great the input files
-
-sv_20151120/flameo_sv_20151120.sh actually runs the group test
-
-results are in /import/monstrum/fndm2_new/subjects/group_sv_20151120/cope*/GroupMean
-
-Group Contrasts:
-
-I also ran the same test, except comparing the groups using FSL's cell mean 4-factor anova. Will redo in ANTs-R.
-
-groupContrasts is the design file. All other files are the same as above (with the featname changed)
-
-results are in /import/monstrum/fndm2_new/subjects/group_sv_20151120/cope*/GroupContrasts
-
+TO DO: run just BPD and NC. 
