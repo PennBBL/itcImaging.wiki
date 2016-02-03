@@ -27,17 +27,17 @@ R2 was too low: 9
 
 All now or later and low correlation between difficulty and RT: 8
 
-Missed too many trials: 10
+Not enough eligible runs: 15
 
-Movement: 4
+  - Missed too many trials: 10
 
-Did not have enough eligible runs: 15
+  - Movement: 5
 
 Did not complete study: 5
 
-Total excluded: 36
+Total excluded: 37
 
-Total included: 147 (BPD=41; MDD=15; NC=50; PSY=41)
+Total included: 146 (NC=51; BPD=39; MDD=15; CR=9; PSY=32)
 
 ***
 
