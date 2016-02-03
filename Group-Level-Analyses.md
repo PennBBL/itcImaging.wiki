@@ -33,5 +33,3 @@ output is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResul
 **Group**
 
 I also ran the above group model without the dimensional variable, but will additionally look at this using ANTsR to run an anova instead.
-
-TO DO: run just BPD and NC. 
