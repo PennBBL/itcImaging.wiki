@@ -27,7 +27,7 @@ this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLeve
 
 this script loops through the three main variables (SV, magnitude, and delay) and each of the dimensional variables. 
 
-output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n146_cope.[model]_eligible/group_[variable]_age_sex_motion
+output is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n146_cope.[model]_ eligible/group_ [variable]_age_sex_motion"
 
 
 **Group**
