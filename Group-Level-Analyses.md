@@ -43,4 +43,5 @@ outupt is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResul
 and thresholdingANOVA.sh first uses fslmaths "ptoz" to transform the p-value to a zstat file, then applies easy_thresh to get significant clusters. 
 
 **Analysis** 
+
 clsVis_fndm2.R uses visreg to get specific statistics on each of the above results for each resulting significant cluster, and outputs a PDF plot of the group means. 
