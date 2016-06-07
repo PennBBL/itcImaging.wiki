@@ -13,9 +13,7 @@ ITCanalysis.m does the actual logistic fit of the hyperbolic function, and calcu
 
 *QA of behavioral data*
 
-I plan to simplify this so that there are fewer scripts to run.
-
-Next I ran /import/monstrum/fndm2_new/progs/behavioral/deletedtrials.m to also calculate how many trials were missed and therefore removed.  Finally, /import/monstrum/fndm2_new/progs/behavioral/eligibility_fndm2.m goes through the data and determines who is eligible and produces both eligible_fndm2.mat and eligible_fndm2.csv files, which lists the scanID, bblID, k-value, eligible runs, and total eligible runs for every eligible subject. It also generates a finalized summary of the behavioral data, completeddata.mat. This script relies on analyzeddata.mat, combined_epiQA10.xls (for the movement data), and Wolf_Satt_all_study_diagnosis_2015-11-17.xls (for group assignment). The .xls and .csv files are located in /import/monstrum/fndm2_new/subjectBehavioralData/
+Finally, /import/monstrum/fndm2_new/progs/behavioral/eligibility_fndm2.m goes through the data and determines who is eligible and produces both eligible_fndm2.mat and eligible_fndm2.csv files, which lists the scanID, bblID, k-value, eligible runs, and total eligible runs for every eligible subject. It also generates a finalized summary of the behavioral data, completeddata.mat. This script relies on analyzeddata.mat, combined_epiQA10.xls (for the movement data), and Wolf_Satt_all_study_diagnosis_2015-11-17.xls (for group assignment). The .xls and .csv files are located in /import/monstrum/fndm2_new/subjectBehavioralData/
 
 path to final eligible list:
 /import/monstrum/fndm2_new/progs/behavioral/eligible_fndm2.mat
