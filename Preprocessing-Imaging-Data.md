@@ -14,4 +14,7 @@ Dico applies the b0 maps to the functional images. The scripts are located in /i
 
 Prestats needs to be run first so that we can get the motion stats to apply during QA of the scans. The scripts are located in /import/monstrum/fndm2_new/progs/prestats. This uses the [scanid]_[series]_dico.nii.gz file, so dico must be completed first. Prestats can be run using prestats_featbatch_fndm2_20140826.sh, which calls on prestats_design_fndm2_20140826.fsf. This creates a folder in each functional scan, located here: /import/monstrum/fndm2_new/subjects/[subject folder]/prestats.feat/.
 
+*coregistration*
+
+Coregistration can be run after prestats or after the first-level analyses for the GLMs. The scripts are located in /import/monstrum/fndm2_new/progs/coregistration. bbr_coreg_loop_fndm2_20140917.sh (and bbr_coreg_fndm2_20140917.sh) will look for whichever folder you want and apply coregistration for each run to get ep2struct.nii.gz to register each functional image to the structural image.  
  
