@@ -2,7 +2,7 @@ Welcome to the itcImaging wiki!
 ***
 **Subjects**
 
-Data comes from two different studies, FNDM2 (derived from DAY2) and NODRA. 102 are in FNDM2, 81 are in NODRA (183 total - only 178 with data). 
+Data comes from two different studies, FNDM2 (derived from DAY2) and NODRA. 102 are in FNDM2, 86 are in NODRA (209 total - only 204 with data). 
 
 
 
