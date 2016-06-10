@@ -8,7 +8,7 @@
 
 /import/monstrum/fndm2_new/progs/behavioral/neuroITC.m is the wrapper which reads through all subject folders to extract the data from the combined files, and then analyze each subject using the script ITCanalysis.m and logisticGLMFit.m. This wrapper generates two files, analyzeddata.mat and neuroecentiredata.mat. analyzeddata.mat contains all the final analyzed data and is a bit cleaner than the neuroecentiredata.mat.
 
-ITCanalysis.m does the actual logistic fit of the hyperbolic function, and calculates the k value, percent Now, and RT. There is some preparation for this that also happens in the neuroITC.m script. This script further calls on logisticGLMFit.m, which applies a much simpler logistic function to get a measure of how engaged subjects were in the task. It applies a simpler function [B + B1*Amt(later) + B2*Delay(later) + B3*Amt(later)^2 + B4*Delay(later)^2] to get r2; if r2<.3, then we assume that they are responding erratically/not engaged in the task. This is the same principle as the paper with Linda Yu and Arthur Lee.  Amt now is left out because it is linear with the intercept (all options were $20 now).
+ITCanalysis.m does the actual logistic fit of the hyperbolic function, and calculates the k value, percent Now, and RT. There is some preparation for this that also happens in the neuroITC.m script. This script further calls on logisticGLMFit.m, which applies a much simpler logistic function to get a measure of how engaged subjects were in the task. It applies a simpler function [B + B1*Amt(later) + B2*Delay(later) + B3*Amt(later)^2 + B4*Delay(later)^2] to get r2; if r2<.3, then we assume that they are responding erratically/not engaged in the task. Amt now is left out because it is linear with the intercept (all options were $20 now). This is the same principle as the paper with Linda Yu and Arthur Lee. 
 
 
 *QA of behavioral data*
@@ -22,3 +22,7 @@ path to final eligible list:
 
 path to final behavioral analyses:
 /import/monstrum/fndm2_new/progs/behavioral/completeddata.mat 
+
+*behavioral analyses*
+
+I also used R to do some simple analyses on the behavioral data. That script is called behavioral_analyses.R.
