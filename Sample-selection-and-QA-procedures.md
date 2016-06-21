@@ -19,7 +19,7 @@ participants must have at least 2 eligible runs
 
 **Excluded prior to behavioral processing:**
 
-15428_5734 (squeezed the call bell every run but #2); 17797_8708 (didn't finish scan); 18161_8817 (didn't finish scan); 18271_9168 (didn't finish scan); 16661_6716 (pilot subject); 16668_5662 (malingering during interview);15685_4196 (missing data);
+17797_8708 (didn't finish scan); 18161_8817 (didn't finish scan); 18271_9168 (didn't finish scan); 16661_6716 (pilot subject); 16668_5662 (malingering during interview);15685_4196 (missing data);
 
 **Excluded participant statistics:**
 
