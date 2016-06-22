@@ -9,7 +9,20 @@ You will need to make sure a few files exist before you can run any of these (wh
 - fndm2_data_measures.rds -- this is the behavioral data turned into rds format from R. This can be done in the script behavioral_analyses.R
 - fndm2_img_list.csv -- this is just a list of the location of all the copes and varcopes for each GLM variable of interest
 
-the behavioral_analyses.R also does the behavioral comparisons of the groups and generates the graphs of interest.
+'behavioral_analyses.R' also does the behavioral comparisons of the groups and generates the graphs of interest.
+
+**ROI**
+
+This analysis gets the general response to the variables of interest (subjective value, magnitude, delay, and the event regressor). The only input is the cope file, without any additional variables in the model. 
+
+this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLevelAnalysis/Group_ROI_analyses.R
+
+this script loops through the four main variables (SV, magnitude, delay, and event). 
+
+output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n176_cope.[model]_eligible/[model]_mean/
+
+thresholdingROI.sh applies easy_thresh as a loop to each of the images. These limits are on the the zstat, not the pvalue, as a way to get a more concentrated image of the important regions of interest to get overall dimensional response in these areas.
+
 **Dimensional**
 
 Dimensional analyses refer to any of the continuous variables we are interested in. These include MAP (anhedonia - higher is more anhedonia); BDI (depression - higher is more depressed); BAI (anxiety - higher is more anxiety?); BSS (sensation-seeking - higher is more sensation-seeking?); log K (discounting - higher is more impatient). This script also replaces any missing variable data with the vector mean.
