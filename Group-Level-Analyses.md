@@ -21,6 +21,8 @@ output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResult
 
 thresholdingROI.sh applies easy_thresh as a loop to each of the images. These limits are on the the zstat, not the pvalue, as a way to get a more concentrated image of the important regions of interest to get overall dimensional response in these areas.
 
+The labels in the visreg file (clsVis_fndm2_fxn_ROI.R) may need to be updated to the newer analysis - the limit has been changed to zstat=8 for sv and delay. 
+
 **Dimensional**
 
 Dimensional analyses refer to any of the continuous variables we are interested in. These include MAP (anhedonia - higher is more anhedonia); BDI (depression - higher is more depressed); BAI (anxiety - higher is more anxiety?); BSS (sensation-seeking - higher is more sensation-seeking?); log K (discounting - higher is more impatient). This script also replaces any missing variable data with the vector mean.
