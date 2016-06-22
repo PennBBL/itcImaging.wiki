@@ -9,8 +9,6 @@ You will need to make sure a few files exist before you can run any of these (wh
 - fndm2_data_measures.rds -- this is the behavioral data turned into rds format from R. This can be done in the script behavioral_analyses.R
 - fndm2_img_list.csv -- this is just a list of the location of all the copes and varcopes for each GLM variable of interest
 
-'behavioral_analyses.R' also does the behavioral comparisons of the groups and generates the graphs of interest.
-
 **ROI**
 
 This analysis gets the general response to the variables of interest (subjective value, magnitude, delay, and the event regressor). The only input is the cope file, without any additional variables in the model. 
@@ -64,3 +62,5 @@ and thresholdingANOVA.sh first uses fslmaths "ptoz" to transform the p-value to 
 **Analysis** 
 
 clsVis_fndm2.R uses visreg to get specific statistics on each of the above results for each resulting significant cluster, and outputs a PDF plot of the group means. 
+
+'behavioral_analyses.R' also does the behavioral comparisons of the groups and generates the graphs of interest.
