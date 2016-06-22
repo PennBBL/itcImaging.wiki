@@ -63,6 +63,6 @@ and thresholdingANOVA.sh first uses fslmaths "ptoz" to transform the p-value to 
 
 **Analysis** 
 
-clsVis_fndm2.R uses visreg to get specific statistics on each of the above results for each resulting significant cluster, and outputs a PDF plot of the group means. 
+clsVis_fndm2.R uses visreg to get specific statistics on each of the above results for each resulting significant cluster, and outputs a PDF plot of the group means. clsVis_fndm2_SV_roi.R was an attempt to apply the bartra ROI masks to the data, although I did not get very far, so it will need some editing. clsVis_example.R was just what I based these scripts off of. 
 
 'behavioral_analyses.R' also does the behavioral comparisons of the groups and generates the graphs of interest.
