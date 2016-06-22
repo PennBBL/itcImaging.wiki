@@ -4,6 +4,12 @@ output is located in /import/monstrum/fndm2_new/groupAnalyses
 
 all analyses include age+sex+motion as covariates.
 
+You will need to make sure a few files exist before you can run any of these (which should hopefully exist but you may need to remake them). These are located in /import/monstrum/fndm2_new/subjectBehavioralData:
+- fnmd2_behavioral_data.csv -- I copied and pasted from the matlab output completeddata.mat from the eligibility script.
+- fndm2_data_measures.rds -- this is the behavioral data turned into rds format from R. This can be done in the script behavioral_analyses.R
+- fndm2_img_list.csv -- this is just a list of the location of all the copes and varcopes for each GLM variable of interest
+
+the behavioral_analyses.R also does the behavioral comparisons of the groups and generates the graphs of interest.
 **Dimensional**
 
 Dimensional analyses refer to any of the continuous variables we are interested in. These include MAP (anhedonia - higher is more anhedonia); BDI (depression - higher is more depressed); BAI (anxiety - higher is more anxiety?); BSS (sensation-seeking - higher is more sensation-seeking?); log K (discounting - higher is more impatient). This script also replaces any missing variable data with the vector mean.
