@@ -23,6 +23,8 @@ participants must have at least 2 eligible runs
 
 **Excluded participant statistics:**
 
+**NEEDS TO BE UPDATED**
+
 R2 was too low: 9
 
 All now or later and low correlation between difficulty and RT: 8
