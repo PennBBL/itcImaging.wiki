@@ -21,7 +21,7 @@ path to final eligible list:
 /import/monstrum/fndm2_new/progs/behavioral/eligible_fndm2.mat or import/monstrum/fndm2_new/subjectBehavioralData/eligible_fndm2.csv
 
 path to final behavioral analyses:
-/import/monstrum/fndm2_new/progs/behavioral/completeddata.mat or /import/monstrum/fndm2_new/subjectBehavioralData/fndm2_behavioral_data.csv (saved from 
+/import/monstrum/fndm2_new/progs/behavioral/completeddata.mat or /import/monstrum/fndm2_new/subjectBehavioralData/fndm2_behavioral_data.csv (saved from the matlab script)
 
 *behavioral analyses*
 
