@@ -3,6 +3,7 @@
 ITCDataImporter.m is a pipeline for processing EPRIME .txt files and .csv files that contain behavioral ITC data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', which contains the entirety of the data processed, in a user specified output directory.
 
 ITCData.csv lists 4 different versions of data:
+
 1. Out of scanner day2 FNDM
 2. In scanner FNDM2 (NODRA)
 3. PNC
@@ -15,24 +16,26 @@ Currently, ITCfilenames.txt contains data called from the following directories:
 The .csv files containing choice data that are saved in individual subjects folders contain columns of the following data: 'ChooseDelayed, Amt1, Delay1, Amt2, Delay2, RT', where Amt1 and Delay1 always denote immediate values, and Amt2, Delay2, denote delayed values. ChooseDelayed indicates which amount was chosen, 0 for immediate and 1 for delayed. RT is reaction time.
 
 Function directory:
-/import/monstrum/Users/finkelm/ITC/mack/
+* /import/monstrum/Users/finkelm/ITC/mack/
 
 Example usage:
-ITCDataImporter(dir)
+* ITCDataImporter(dir)
 
 Loads:
-ITCfilenames.txt (list of file names, can be created by function also)
+* ITCfilenames.txt (list of file names, can be created by function also)
 
 Calls:
-eprimetxttomatlab.m (converts emprime .txt file to cell array containing variables)
-getcsvdata.m (retrieves numerical data 
-getcsvheader.m (retrieves variable names of a .csv file)
-getEprimeDate.m (retrieves date from eprime .txt file)
-ITCanalysis.m (processes data)
-logisticGLMFit.m (processes data)
-getStructVars.m (recursively retrieves variables contained within structures)
-strsplit.m (splits a string along a delimiter)
+* eprimetxttomatlab.m (converts emprime .txt file to cell array containing variables)
+* getcsvdata.m (retrieves numerical data 
+* getcsvheader.m (retrieves variable names of a .csv file)
+* getEprimeDate.m (retrieves date from eprime .txt file)
+* ITCanalysis.m (processes data)
+* logisticGLMFit.m (processes data)
+* getStructVars.m (recursively retrieves variables contained within structures)
+* strsplit.m (splits a string along a delimiter)
 
 Outputs:
-Subject choice data in individual subject's folder (.csv)
-All imported and processed data (.csv)
+* Subject choice data in individual subject's folder (.csv)
+* * .csv location for versions 1 and 2: same directory as eprime file
+* * location for version 4: /import/monstrum/neff/subjects/bblid_scanid/behavioral/itc/
+* All imported and processed data (.csv)
