@@ -21,7 +21,7 @@ Example usage:
 ITCDataImporter(dir)
 
 Loads:
-ITCfilenames.txt
+ITCfilenames.txt (list of file names, can be created by function also)
 
 Calls:
 eprimetxttomatlab.m (converts emprime .txt file to cell array containing variables)
