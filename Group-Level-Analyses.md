@@ -33,7 +33,7 @@ this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLeve
 
 this script loops through the three main variables (SV, magnitude, and delay) and each of the dimensional variables. 
 
-output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n176_cope.[model]_eligible/[variable]_age_sex_motion
+output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n177_cope.[model]_eligible/[variable]_age_sex_motion
 
 thresholdingDimension.sh applies easy_thresh as a loop
 
@@ -48,7 +48,7 @@ this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLeve
 
 this script loops through the three main variables (SV, magnitude, and delay) and each of the dimensional variables. 
 
-output is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n176_cope.[model]_ eligible/group_ [variable]_age_sex_motion"
+output is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n177_cope.[model]_ eligible/group_ [variable]_age_sex_motion"
 
 thresholdingGroup.sh applies easy_thresh as a loop
 
@@ -57,7 +57,7 @@ thresholdingGroup.sh applies easy_thresh as a loop
 I also ran the  group model as an ANOVA at each voxel using ANTsR. 
 The analysis script is located here: /import/monstrum/fndm2_new/progs/groupLevelAnalysis/groupANOVA.R
 
-outupt is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n176_cope.[model]_ eligible/ANOVA/group_age_sex_motion"
+outupt is located here: "/import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n177_cope.[model]_ eligible/ANOVA/group_age_sex_motion"
 
 and thresholdingANOVA.sh first uses fslmaths "ptoz" to transform the p-value to a zstat file, then applies easy_thresh to get significant clusters. 
 
