@@ -17,7 +17,7 @@ this analysis script is located here: /import/monstrum/fndm2_new/progs/groupLeve
 
 this script loops through the four main variables (SV, magnitude, delay, and event). 
 
-output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n176_cope.[model]_eligible/[model]_mean/
+output is located here: /import/monstrum/fndm2_new/groupAnalyses/voxelwiseResults/n177_cope.[model]_eligible/[model]_mean/
 
 thresholdingROI.sh applies easy_thresh as a loop to each of the images. These limits are on the the zstat, not the pvalue, as a way to get a more concentrated image of the important regions of interest to get overall dimensional response in these areas.
 
