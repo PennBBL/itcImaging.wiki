@@ -23,8 +23,6 @@ participants must have at least 2 eligible runs
 
 **Excluded participant statistics:**
 
-**NEEDS TO BE UPDATED**
-
 Tjur's D was too low: 4
 
 All now or later and low correlation between difficulty and RT: 10
