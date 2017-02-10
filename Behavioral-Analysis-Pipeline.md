@@ -1,15 +1,18 @@
 ***PAGE IS NOT FINISHED***
 
-ITCDataImporter.m is a pipeline for processing EPRIME .txt files and .csv files that contain behavioral ITC data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', which contains the entirety of the data processed, in a user specified output directory.
+ITCDataImporter.m is a pipeline for processing EPRIME .txt files and .csv files that contain behavioral ITC, RISK, and LOSS data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', which contains the entirety of the data processed, in a user specified output directory.
 
 ITCData.csv lists 4 different versions of data:
 
 1. Out of scanner day2 FNDM
 2. In scanner FNDM2 (NODRA)
-3. PNC
+3. GRMPY
 4. NEFF
+5. PNC
 
-ITCfilenames.txt is a file that lists files that contain unprocessed ITC data. This text file is loaded by the function. There is code that is commented out in the function that can be used to search for specified subject data and save a different version of ITCfilenames.txt before it is loaded, if different data needs to be processed.
+NeuroEcfilenames.txt is a file that lists files that contain data that will be processed in this pipeline. 
+
+There is code that is commented out in the function that can be used to search for specified subject data and save a different version of NeuroEcfilenames.txt before it is loaded, if different data needs to be processed.
 
 Currently, ITCfilenames.txt contains data called from the following directories: /import/monstrum/????/subjects/*/*_*/data/econ/ITC/ITC*.txt , /import/monstrum/fndm2_new/subjects/*_*/behavioral/ITC_combined*.txt , /import/monstrum2/Users/finkelm/ITC/mack/*.csv .
 
