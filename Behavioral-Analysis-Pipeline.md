@@ -1,9 +1,8 @@
 ***PAGE IS NOT FINISHED***
 
-ITCDataImporter.m is a pipeline for processing EPRIME .txt files and .csv files that contain behavioral ITC, RISK, and LOSS data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', which contains the entirety of the data processed, in a user specified output directory.
+NeuroEcPipeline.m is a pipeline for processing EPRIME .txt files and .csv files that contain behavioral ITC, RISK, and LOSS data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv', which contain the entirety of the data processed, in a user specified output directory.
 
-ITCData.csv lists 4 different versions of data:
-
+'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv' lists 4 different versions of data:
 1. Out of scanner day2 FNDM
 2. In scanner FNDM2 (NODRA)
 3. GRMPY
@@ -14,7 +13,7 @@ NeuroEcfilenames.txt is a file that lists files that contain data that will be p
 
 There is code that is commented out in the function that can be used to search for specified subject data and save a different version of NeuroEcfilenames.txt before it is loaded, if different data needs to be processed.
 
-Currently, ITCfilenames.txt contains data called from the following directories: /import/monstrum/????/subjects/*/*_*/data/econ/ITC/ITC*.txt , /import/monstrum/fndm2_new/subjects/*_*/behavioral/ITC_combined*.txt , /import/monstrum2/Users/finkelm/ITC/mack/*.csv .
+Currently, NeuroEcFilenames.txt contains data called from the following directories: /import/monstrum/????/subjects/*/*_*/data/econ/ITC/ITC*.txt , /import/monstrum/fndm2_new/subjects/*_*/behavioral/ITC_combined*.txt , /import/monstrum2/Users/finkelm/ITC/mack/*.csv .
 
 The .csv files containing choice data that are saved in individual subjects folders contain columns of the following data: 'ChooseDelayed, Amt1, Delay1, Amt2, Delay2, RT', where Amt1 and Delay1 always denote immediate values, and Amt2, Delay2, denote delayed values. ChooseDelayed indicates which amount was chosen, 0 for immediate and 1 for delayed. RT is reaction time.
 
