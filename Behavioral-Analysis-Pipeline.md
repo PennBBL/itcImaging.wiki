@@ -15,7 +15,7 @@ Function directory:
 * /import/monstrum/Users/finkelm/ITC/mack/
 
 Example usage:
-* NeuroEcPipeline(dir)
+* NeuroEcPipeline(outputdir)
 
 Loads:
 * NeuroEcfilenames.txt (list of file names, can be created by function also)
