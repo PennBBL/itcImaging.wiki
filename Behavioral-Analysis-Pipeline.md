@@ -1,15 +1,17 @@
-NeuroEcPipeline.m is a pipeline for processing EPRIME .txt files as well as .csv files that contain behavioral ITC, RISK, and LOSS data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv', which contain the each subject's processed data in a user specified output directory.
+NeuroEcPipeline.m is a pipeline for processing EPRIME .txt files as well as .csv files that contain raw ITC, RISK, and LOSS choice data. This function saves two types of outputs: individual .csv files that contain choice data for each subject, and master .csv files for each type of task that contain data analysis for all subjects. The master files, namely 'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv', are deposited in a user-specified directory.
 
 This function takes one argument, dir, which is the name of the directory to be used to deposit the processed files.
 
-'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv' lists 4 different versions of data using the following key:
+The output files 'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv' list 4 different sources of data using the following "version" key:
 1. Out of scanner day2 FNDM
 2. In scanner FNDM2 (NODRA)
 3. GRMPY
 4. NEFF
 5. PNC
 
-NeuroEcfilenames.txt is a file that lists files that contain data that will be processed in this pipeline. There is code that is commented out in the function that can be used to search for DAY2, FNDM, and GRMPY subject data on monstrum and create the file NeuroEcfilenames.txt, which would then be loaded and processed by the pipeline. In addition, .csv files containing unprocessed choice data for NEFF and PNC subjects are pulled from /import/monstrum2/Users/finkelm/ITC/mack/NeuroEcRawCsvs/ and their paths are added to NeuroEcfilenames.txt.
+NeuroEcfilenames.txt is a lists of files that contain data that will be processed in this pipeline. There is code that is commented out in the function that is be used to search for DAY2, FNDM, and GRMPY subject data on monstrum and create the file NeuroEcfilenames.txt, which would then be loaded and processed by the pipeline. In addition, .csv files containing unprocessed choice data for NEFF and PNC subjects are pulled from /import/monstrum2/Users/finkelm/ITC/mack/NeuroEcRawCsvs/ and their paths are added to NeuroEcfilenames.txt.
+
+While the pipeline is running, the percentage of total subjects that have been processed so far is listed and updated on the command line.
 
 The pipeline generates takes EPRIME .txt files and generates .csv files containing choice data that are then saved in individual subjects' folders. The .csvs of choice data from individual NEFF subjects are saved in their respective folders on monstrum, and as there are no PNC subject data folders, the choice data from those subjects are saved in "*specifiedOutputDirectory*/subjects/".
 
