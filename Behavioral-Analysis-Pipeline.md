@@ -39,7 +39,7 @@ Calls:
 
 Outputs:
 * Subject choice data in individual subject's folder (.csv)
-* * .csv location for versions 1 and 2: same directory as eprime file
-* * location for version NEFF data: /import/monstrum/neff/subjects/bblid_scanid/behavioral/
-* * location for PNC data = (dir)/subjects/bblid_scanid/behavioral/
+** .csv location for versions 1 and 2: same directory as eprime file
+** location for version NEFF data: /import/monstrum/neff/subjects/bblid_scanid/behavioral/
+** location for PNC data = (dir)/subjects/bblid_scanid/behavioral/
 * All imported and processed data (.csv in directory dir)
