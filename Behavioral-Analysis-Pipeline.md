@@ -1,6 +1,6 @@
 NeuroEcPipeline.m is a pipeline for processing EPRIME .txt files as well as .csv files that contain behavioral ITC, RISK, and LOSS data. This function saves individual .csv files containing choice data for each subject in their respective directories, and it saves 'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv', which contain the each subject's processed data in a user specified output directory.
 
-This function takes one argument, "outputDir", which is the name of the directory to be used to deposit the processed files.
+This function takes one argument, dir, which is the name of the directory to be used to deposit the processed files.
 
 'ITCData.csv', 'RISKData.csv', and 'LOSSData.csv' lists 4 different versions of data using the following key:
 1. Out of scanner day2 FNDM
@@ -17,7 +17,7 @@ Function directory:
 * /import/monstrum/Users/finkelm/ITC/mack/
 
 Example usage:
-* NeuroEcPipeline(outputdir)
+* NeuroEcPipeline(dir)
 
 Input:
 * outputdir (name of directory in which data will be deposited)
